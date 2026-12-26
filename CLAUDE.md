@@ -28,6 +28,7 @@ Page statique sans build, servie par GitHub Pages depuis `main` à la racine. To
 - `avatar/appris.js` : coefficients de petits détecteurs (lunettes, verres foncés, barbe), fabriqués par `tools/apprendre.py`. Si `yeux()` ou `bas3()` change dans `analyse.js`, il faut les réapprendre.
 - `coiffe` : casquette, bonnet, chapeau, turban ou voile vus sur la photo ; le joueur peut changer le type. `teint` et `sans` : retouches facultatives du joueur (« Retoucher »).
 - Si le rendu de `buste.js` change, augmenter `VERSION` : les avatars déjà faits se redessinent tout seuls.
+- Ton des questions (`themes.js`) : celui de l'auteur du jeu. Oral, direct, mots simples (« direct », « vraiment », « truc », « tout le temps »), sans le « ne » de la négation, mais sans fautes d'orthographe.
 - Noms, thèmes et dessins sont originaux : ne pas reprendre ceux d'un jeu du commerce.
 - Avant de pousser : `npm i` puis `npm test`.
 
